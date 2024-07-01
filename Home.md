@@ -5,8 +5,7 @@ CryoCARE uses JSON (JavaScript Object Notation) configuration files and runs in 
 
 
 ## 1. Installing CryoCARE
-
-	To install CryoCARE on CUDA11, Miniconda (https://docs.anaconda.com/miniconda/miniconda-install/) must first be installed, to enable the creation of the specific Conda environment. Once Miniconda has been installed, follow the installation instructions below in your terminal.
+To install CryoCARE on CUDA11, Miniconda (https://docs.anaconda.com/miniconda/miniconda-install/) must first be installed, to enable the creation of the specific Conda environment. Once Miniconda has been installed, follow the installation instructions below in your terminal.
 conda create -n cryocare_11 python=3.8 cudatoolkit=11.0 cudnn=8.0 -c conda-forge
 conda activate cryocare_11
 pip install tensorflow==2.4
