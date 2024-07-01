@@ -1,15 +1,16 @@
 # Welcome to the CryoCARE wiki!
 
 CryoCARE is a program for denoising tomograms using machine learning. It was developed by Tim-Oliver BUCHHOLZ and Florian JUG, and is available on the following GitHub: https://github.com/TomCrey/CryoCARE. It trains a denoising U-Net for tomographic reconstruction using the Noise2Noise training paradigm. The user is asked to provide two tomograms of the same sample, one even and one odd. These even and odd tomograms correspond to the different inclinations of the tilt-series during image acquisition. For example, even tomograms correspond to images at 2, 4, 6° and odd tomograms to images at 1, 3, 5°. CryoCARE will then compare these two tomograms to train the program to know what is noise and what is not.
+
 CryoCARE uses JSON (JavaScript Object Notation) configuration files and runs in three steps after installation, all of which are explained below. These three steps can be carried out either on the command line (for this, please read the following README: https://github.com/juglab/cryoCARE_pip) or via the Graphical User Interface (GUI) I've developed, part that I will develop further here.
 
 
 ## 1. Installing CryoCARE
 To install CryoCARE on CUDA11, Miniconda (https://docs.anaconda.com/miniconda/miniconda-install/) must first be installed, to enable the creation of the specific Conda environment. Once Miniconda has been installed, follow the installation instructions below in your terminal.
-conda create -n cryocare_11 python=3.8 cudatoolkit=11.0 cudnn=8.0 -c conda-forge
-conda activate cryocare_11
-pip install tensorflow==2.4
-pip install cryoCARE
+`conda create -n cryocare_11 python=3.8 cudatoolkit=11.0 cudnn=8.0 -c conda-forge`
+`conda activate cryocare_11`
+`pip install tensorflow==2.4`
+`pip install cryoCARE`
 
 For CUDA10, Miniconda must also be installed, but the installation pipeline is slightly different, so you need to follow these commands in your terminal. 
 conda create -n cryocare -c conda-forge -c anaconda python=3 keras-gpu=2.3.1
