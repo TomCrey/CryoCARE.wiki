@@ -2,7 +2,7 @@
 
 CryoCARE is a program for denoising tomograms using machine learning. It was developed by Tim-Oliver BUCHHOLZ and Florian JUG, and is available on the following GitHub: https://github.com/juglab/cryoCARE_pip. It trains a denoising U-Net for tomographic reconstruction using the Noise2Noise training paradigm. The user is asked to provide two tomograms of the same sample, one even and one odd. These even and odd tomograms correspond to the different inclinations of the tilt-series during image acquisition. For example, even tomograms correspond to images at 2, 4, 6° and odd tomograms to images at 1, 3, 5°. CryoCARE will then compare these two tomograms to train the program to know what is noise and what is not.
 
-CryoCARE uses JSON (JavaScript Object Notation) configuration files and runs in three steps after installation, all of which are explained below. These three steps can be carried out either on the command line (for this, please read the following README: https://github.com/juglab/cryoCARE_pip) or via the Graphical User Interface (GUI) I've developed, part that I will develop further here.
+CryoCARE uses JSON (JavaScript Object Notation) configuration files and runs in three steps after installation, all of which are explained below. These three steps can be carried out either on the command line (for this, please read the following README: hhttps://github.com/juglab/cryoCARE_pip?tab=readme-ov-file#readme) or via the Graphical User Interface (GUI) I've developed, part that I will develop further here.
 
 
 ## 1. Installing CryoCARE
